@@ -14,6 +14,10 @@
 
 #define PRIOR_IDLE 125
 
+&lt {
+    tapping-term-ms = <175>;
+};
+
 &sk {
     release-after-ms = <2000>;
 };
@@ -60,7 +64,7 @@
                 &kp B  &kp L  &kp D  &kp W  &none         &none  &kp F  &kp O      &kp U    &kp J
                 &kp N  &kp R  &kp T  &kp S  &blt NUM G    &kp Y  &kp H  &kp E      &kp A    &kp I
                 &kp Z  &kp Q  &kp M  &kp C  &kp V         &kp K  &kp P  &kp COMMA  &kp DOT  &kp X
-                &mo EXT  &kp SPACE                        &none  &blt SYM ESC
+                &mo EXT  &kp SPACE                        &none  &lt SYM ESC
             >;
         };
 
