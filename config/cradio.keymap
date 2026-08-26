@@ -70,9 +70,9 @@
 
         sym {
             bindings = <
-                &kp PRCNT  &kp AT    &kp HASH  &kp DLLR  &none       &none      &kp PLUS   &kp MINUS  &kp UNDER  &kp PIPE
-                &kp LPAR   &kp LBKT  &kp LBRC  &kp FSLH  &kp BSLH    &kp EXCL   &kp QMARK  &kp DQT    &kp COLON  &kp EQUAL
-                &kp RPAR   &kp RBKT  &kp RBRC  &kp STAR  &kp AMPS    &kp TILDE  &kp GRAVE  &kp SQT    &kp SEMI   &kp CARET
+                &kp PRCNT  &kp AT    &kp HASH  &kp DLLR  &none       &none      &kp PIPE   &kp DQT    &kp EQUAL  &kp PLUS
+                &kp LPAR   &kp LBKT  &kp LBRC  &kp FSLH  &kp BSLH    &kp EXCL   &kp QMARK  &kp SQT    &kp COLON  &kp MINUS
+                &kp RPAR   &kp RBKT  &kp RBRC  &kp STAR  &kp AMPS    &kp CARET  &kp TILDE  &kp GRAVE  &kp SEMI   &kp UNDER
                 &trans  &none                                        &none  &none
             >;
         };
